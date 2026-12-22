@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "desc": "泛化留出集：另写 24 条同义/改写问法，不参与任何规则调优，仅用于最终一次性泛化测评",
+    "version": "1.0"
+  },
+  "single": [
+    {"id": "H01", "q": "整体风险等级是怎么分布的", "intent": "severity_distribution"},
+    {"id": "H02", "q": "按攻击途径统计一下数量", "intent": "attack_vector_distribution"},
+    {"id": "H03", "q": "出现频率最高的弱点类型是什么", "intent": "top_weakness"},
+    {"id": "H04", "q": "CVE-2024-0182 详细情况如何", "intent": "cve_profile", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "H05", "q": "CVE-2024-0182 受影响的厂商有哪些", "intent": "cve_products", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "H06", "q": "CVE-2024-0182 对应哪个弱点类型", "intent": "cve_weakness_chain", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "H07", "q": "CWE-79 的父类是什么", "intent": "weakness_ancestors", "params": {"cwe": "CWE-79"}},
+    {"id": "H08", "q": "dell 的产品线有哪些", "intent": "vendor_products", "params": {"vendor": "dell"}},
+    {"id": "H09", "q": "思科有哪些严重漏洞", "intent": "vendor_critical_cves", "params": {"vendor": "cisco"}},
+    {"id": "H10", "q": "CWE-416 涉及哪些漏洞", "intent": "weakness_cves", "params": {"cwe": "CWE-416"}},
+    {"id": "H11", "q": "CWE-89 能被哪些 CAPEC 利用", "intent": "weakness_attack_patterns", "params": {"cwe": "CWE-89"}},
+    {"id": "H12", "q": "CVE-2024-0182 关联的攻击手法", "intent": "cve_attack_patterns", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "H13", "q": "cisco 与 dell 共享的弱点类型", "intent": "vendor_shared_weakness", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "H14", "q": "从 cisco 出发到 dell 的距离", "intent": "vendor_shortest_path", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "H15", "q": "0xjacky/nginx_ui 的 2.0.0.beta.12 是否受影响", "intent": "product_version_cves", "params": {"version": "2.0.0.beta.12"}},
+    {"id": "H16", "q": "哪些漏洞描述里提到 denial of service", "intent": "keyword_search", "params": {"keyword": "denial of service"}},
+    {"id": "H17", "q": "引用域名分布是怎样的", "intent": "reference_domains"},
+    {"id": "H18", "q": "厂商影响面排行", "intent": "vendor_degree"},
+    {"id": "H19", "q": "漏洞数量随时间怎么变化", "intent": "published_trend"},
+    {"id": "H20", "q": "CVE-2024-20253 的可溯源证据", "intent": "cve_evidence_chain", "params": {"cve": "CVE-2024-20253"}},
+    {"id": "H21", "q": "dell 每个月披露多少漏洞", "intent": "vendor_recent_cves", "params": {"vendor": "dell"}},
+    {"id": "H22", "q": "CWE-74 下面有哪些子类型", "intent": "weakness_children", "params": {"cwe": "CWE-74"}},
+    {"id": "H23", "q": "dell 的弱点构成如何", "intent": "vendor_weakness_profile", "params": {"vendor": "dell"}},
+    {"id": "H24", "q": "微软最近披露了哪些漏洞", "intent": "vendor_recent_cves", "params": {"vendor": "microsoft"}}
+  ]
+}

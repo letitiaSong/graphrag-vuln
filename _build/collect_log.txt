@@ -1,0 +1,13 @@
+[CRITICAL/w1] GET p1 startIndex=0
+[CRITICAL/w1] totalResults=1060
+[CRITICAL/w1] done 1060 / 1060
+[CRITICAL/w2] GET p1 startIndex=0
+[CRITICAL/w2] totalResults=512
+[CRITICAL/w2] done 512 / 512
+[HIGH/w1] GET p1 startIndex=0
+[HIGH/w1] totalResults=2345
+[HIGH/w1] GET p2 startIndex=2000
+[HIGH/w1] done 2345 / 2345
+[HIGH/w2] GET p1 startIndex=0
+[HIGH/w2] totalResults=1944
+[HIGH/w2] done 1944 / 1944

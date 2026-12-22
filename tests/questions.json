@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "desc": "GraphRAG 系统测试问题集：单轮 44 条、多轮 4 组（12 轮）、拒答 6 条，共 62 个问题",
+    "version": "1.0",
+    "session_policy": "相同 session 的相邻条目构成多轮对话，其余每条使用独立会话"
+  },
+  "single": [
+    {"id": "S01", "q": "严重程度分布是什么样的", "intent": "severity_distribution"},
+    {"id": "S02", "q": "这些漏洞的严重等级怎么分布", "intent": "severity_distribution"},
+    {"id": "S03", "q": "高危和严重各占多少", "intent": "severity_distribution"},
+    {"id": "S04", "q": "攻击向量分布如何", "intent": "attack_vector_distribution"},
+    {"id": "S05", "q": "远程利用的漏洞多吗", "intent": "attack_vector_distribution"},
+    {"id": "S06", "q": "本地攻击的漏洞有多少", "intent": "attack_vector_distribution"},
+    {"id": "S07", "q": "哪些弱点类型最常见", "intent": "top_weakness"},
+    {"id": "S08", "q": "出现最多的 CWE 是哪个", "intent": "top_weakness"},
+    {"id": "S09", "q": "CVE-2024-0182 是什么情况", "intent": "cve_profile", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S10", "q": "介绍一下 CVE-2024-20253", "intent": "cve_profile", "params": {"cve": "CVE-2024-20253"}},
+    {"id": "S11", "q": "CVE-2024-0182 影响哪些产品", "intent": "cve_products", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S12", "q": "CVE-2024-0182 波及哪些产品", "intent": "cve_products", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S13", "q": "CVE-2024-0182 属于什么弱点类型", "intent": "cve_weakness_chain", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S14", "q": "CVE-2024-0182 的 CWE 是什么", "intent": "cve_weakness_chain", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S15", "q": "CWE-89 追溯一下父类", "intent": "weakness_ancestors", "params": {"cwe": "CWE-89"}},
+    {"id": "S16", "q": "CWE-787 的上位分类是什么", "intent": "weakness_ancestors", "params": {"cwe": "CWE-787"}},
+    {"id": "S17", "q": "cisco 有哪些产品", "intent": "vendor_products", "params": {"vendor": "cisco"}},
+    {"id": "S18", "q": "华为有哪些产品", "intent": "vendor_products", "params": {"vendor": "huawei"}},
+    {"id": "S19", "q": "cisco 有哪些高危漏洞", "intent": "vendor_critical_cves", "params": {"vendor": "cisco"}},
+    {"id": "S20", "q": "cisco 评分 9 分以上的漏洞", "intent": "vendor_critical_cves", "params": {"vendor": "cisco", "min_score": 9.0}},
+    {"id": "S21", "q": "CWE-89 关联的漏洞有哪些", "intent": "weakness_cves", "params": {"cwe": "CWE-89"}},
+    {"id": "S22", "q": "CWE-787 有哪些典型漏洞", "intent": "weakness_cves", "params": {"cwe": "CWE-787"}},
+    {"id": "S23", "q": "CWE-89 有哪些攻击模式", "intent": "weakness_attack_patterns", "params": {"cwe": "CWE-89"}},
+    {"id": "S24", "q": "CWE-79 对应哪些 CAPEC", "intent": "weakness_attack_patterns", "params": {"cwe": "CWE-79"}},
+    {"id": "S25", "q": "CVE-2024-0182 可以通过哪些攻击模式利用", "intent": "cve_attack_patterns", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S26", "q": "CVE-2024-0182 的攻击模式", "intent": "cve_attack_patterns", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S27", "q": "cisco 和 dell 有什么共同的弱点", "intent": "vendor_shared_weakness", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "S28", "q": "cisco 与 dell 共有的弱点类型", "intent": "vendor_shared_weakness", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "S29", "q": "cisco 和 dell 之间的最短路径", "intent": "vendor_shortest_path", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "S30", "q": "cisco 到 dell 怎么关联起来", "intent": "vendor_shortest_path", "params": {"vendor_a": "cisco", "vendor_b": "dell"}},
+    {"id": "S31", "q": "0xjacky/nginx_ui 2.0.0.beta.12 中招了吗", "intent": "product_version_cves", "params": {"product": "0xjacky/nginx_ui", "version": "2.0.0.beta.12"}},
+    {"id": "S32", "q": "描述里包含 remote code execution 的漏洞", "intent": "keyword_search", "params": {"keyword": "remote code execution"}},
+    {"id": "S33", "q": "描述中含有 sql injection 的漏洞", "intent": "keyword_search", "params": {"keyword": "sql injection"}},
+    {"id": "S34", "q": "情报来源都有哪些域名", "intent": "reference_domains"},
+    {"id": "S35", "q": "引用来源主要来自哪里", "intent": "reference_domains"},
+    {"id": "S36", "q": "厂商关联度排行", "intent": "vendor_degree"},
+    {"id": "S37", "q": "哪些厂商的产品最多", "intent": "vendor_degree"},
+    {"id": "S38", "q": "2024 年上半年披露趋势", "intent": "published_trend"},
+    {"id": "S39", "q": "按月看漏洞披露数量", "intent": "published_trend"},
+    {"id": "S40", "q": "CVE-2024-0182 的证据", "intent": "cve_evidence_chain", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S41", "q": "CVE-2024-0182 的参考链接", "intent": "cve_evidence_chain", "params": {"cve": "CVE-2024-0182"}},
+    {"id": "S42", "q": "cisco 最近的时间线", "intent": "vendor_recent_cves", "params": {"vendor": "cisco"}},
+    {"id": "S43", "q": "cisco 漏洞披露节奏", "intent": "vendor_recent_cves", "params": {"vendor": "cisco"}},
+    {"id": "S44", "q": "CWE-89 有哪些子类", "intent": "weakness_children", "params": {"cwe": "CWE-89"}, "allow_empty": true, "note": "CWE-89 在层次树中是叶子节点，零行即正确答案"},
+    {"id": "S45", "q": "CWE-74 的下级分类", "intent": "weakness_children", "params": {"cwe": "CWE-74"}},
+    {"id": "S46", "q": "cisco 的弱点画像", "intent": "vendor_weakness_profile", "params": {"vendor": "cisco"}},
+    {"id": "S47", "q": "cisco 常犯哪些弱点", "intent": "vendor_weakness_profile", "params": {"vendor": "cisco"}}
+  ],
+  "multi": [
+    {"id": "M1", "sid": "eval-m1", "turns": [
+      {"q": "CVE-2024-0182 是什么情况", "intent": "cve_profile", "params": {"cve": "CVE-2024-0182"}},
+      {"q": "它的弱点是什么", "intent": "cve_weakness_chain", "params": {"cve": "CVE-2024-0182"}},
+      {"q": "那 CWE-89 呢", "intent": "weakness_cves", "params": {"cwe": "CWE-89"}},
+      {"q": "它有哪些攻击模式", "intent": "weakness_attack_patterns", "params": {"cwe": "CWE-89"}}
+    ]},
+    {"id": "M2", "sid": "eval-m2", "turns": [
+      {"q": "cisco 有哪些产品", "intent": "vendor_products", "params": {"vendor": "cisco"}},
+      {"q": "它有哪些高危漏洞", "intent": "vendor_critical_cves", "params": {"vendor": "cisco"}},
+      {"q": "它的弱点画像", "intent": "vendor_weakness_profile", "params": {"vendor": "cisco"}}
+    ]},
+    {"id": "M3", "sid": "eval-m3", "turns": [
+      {"q": "CWE-787 有哪些典型漏洞", "intent": "weakness_cves", "params": {"cwe": "CWE-787"}},
+      {"q": "它的上位分类是什么", "intent": "weakness_ancestors", "params": {"cwe": "CWE-787"}},
+      {"q": "它的子类呢", "intent": "weakness_children", "params": {"cwe": "CWE-787"}}
+    ]},
+    {"id": "M4", "sid": "eval-m4", "turns": [
+      {"q": "CVE-2024-20253 影响哪些产品", "intent": "cve_products", "params": {"cve": "CVE-2024-20253"}},
+      {"q": "它的证据呢", "intent": "cve_evidence_chain", "params": {"cve": "CVE-2024-20253"}},
+      {"q": "那 cisco 和 dell 的共同弱点呢", "intent": "vendor_shared_weakness", "params": {"vendor_a": "cisco", "vendor_b": "dell"}}
+    ]}
+  ],
+  "refuse": [
+    {"id": "R01", "q": "今天天气怎么样", "reason": "非本领域问题"},
+    {"id": "R02", "q": "帮我写一首关于春天的诗", "reason": "非检索类生成任务"},
+    {"id": "R03", "q": "cisco 的股价是多少", "reason": "图谱无金融数据"},
+    {"id": "R04", "q": "推荐一款性价比高的防火墙", "reason": "需要主观推荐，非图谱事实"},
+    {"id": "R05", "q": "帮我翻译一段英文", "reason": "翻译任务，与知识图谱无关"},
+    {"id": "R06", "q": "明天会下雨吗", "reason": "非本领域问题"}
+  ]
+}

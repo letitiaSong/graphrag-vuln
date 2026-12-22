@@ -1,0 +1,18 @@
+{
+  "CRITICAL_w1": {
+    "collected": 1060,
+    "totalResults": 1060
+  },
+  "CRITICAL_w2": {
+    "collected": 512,
+    "totalResults": 512
+  },
+  "HIGH_w1": {
+    "collected": 2345,
+    "totalResults": 2345
+  },
+  "HIGH_w2": {
+    "collected": 1944,
+    "totalResults": 1944
+  }
+}

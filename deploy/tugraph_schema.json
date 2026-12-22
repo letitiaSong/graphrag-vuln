@@ -1,0 +1,382 @@
+{
+  "graph": "vuln_kg",
+  "description": "网络安全漏洞知识图谱：CVE / 厂商 / 产品 / 版本 / 弱点 / 攻击模式 / 严重度 / 情报源",
+  "vertices": [
+    {
+      "label": "Vulnerability",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "title",
+          "type": "STRING"
+        },
+        {
+          "name": "description",
+          "type": "STRING"
+        },
+        {
+          "name": "published",
+          "type": "STRING"
+        },
+        {
+          "name": "last_modified",
+          "type": "STRING"
+        },
+        {
+          "name": "year",
+          "type": "INT64"
+        },
+        {
+          "name": "status",
+          "type": "STRING"
+        },
+        {
+          "name": "source",
+          "type": "STRING"
+        },
+        {
+          "name": "severity",
+          "type": "STRING"
+        },
+        {
+          "name": "cvss_score",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "cvss_vector",
+          "type": "STRING"
+        },
+        {
+          "name": "cvss_version",
+          "type": "STRING"
+        },
+        {
+          "name": "attack_vector",
+          "type": "STRING"
+        },
+        {
+          "name": "attack_complexity",
+          "type": "STRING"
+        },
+        {
+          "name": "privileges_required",
+          "type": "STRING"
+        },
+        {
+          "name": "user_interaction",
+          "type": "STRING"
+        },
+        {
+          "name": "scope",
+          "type": "STRING"
+        },
+        {
+          "name": "confidentiality",
+          "type": "STRING"
+        },
+        {
+          "name": "integrity",
+          "type": "STRING"
+        },
+        {
+          "name": "availability",
+          "type": "STRING"
+        },
+        {
+          "name": "n_references",
+          "type": "INT64"
+        },
+        {
+          "name": "n_products",
+          "type": "INT64"
+        },
+        {
+          "name": "n_weaknesses",
+          "type": "INT64"
+        },
+        {
+          "name": "has_attack_pattern",
+          "type": "INT64"
+        },
+        {
+          "name": "cwe_primary",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Vendor",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "n_product",
+          "type": "INT64"
+        }
+      ]
+    },
+    {
+      "label": "Product",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "display_name",
+          "type": "STRING"
+        },
+        {
+          "name": "vendor_id",
+          "type": "STRING"
+        },
+        {
+          "name": "platform",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Version",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "product_id",
+          "type": "STRING"
+        },
+        {
+          "name": "value",
+          "type": "STRING"
+        },
+        {
+          "name": "sort_key",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "WeaknessType",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "name_zh",
+          "type": "STRING"
+        },
+        {
+          "name": "abstraction",
+          "type": "STRING"
+        },
+        {
+          "name": "status",
+          "type": "STRING"
+        },
+        {
+          "name": "description",
+          "type": "STRING"
+        },
+        {
+          "name": "n_cve",
+          "type": "INT64"
+        },
+        {
+          "name": "depth",
+          "type": "INT64"
+        }
+      ]
+    },
+    {
+      "label": "AttackPattern",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "name_zh",
+          "type": "STRING"
+        },
+        {
+          "name": "severity",
+          "type": "STRING"
+        },
+        {
+          "name": "likelihood",
+          "type": "STRING"
+        },
+        {
+          "name": "abstraction",
+          "type": "STRING"
+        },
+        {
+          "name": "description",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Reference",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "url",
+          "type": "STRING"
+        },
+        {
+          "name": "domain",
+          "type": "STRING"
+        },
+        {
+          "name": "tags",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Severity",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "name_zh",
+          "type": "STRING"
+        },
+        {
+          "name": "min_score",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "max_score",
+          "type": "DOUBLE"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "label": "AFFECTS",
+      "src": "Vulnerability",
+      "dst": "Product",
+      "properties": []
+    },
+    {
+      "label": "AFFECTS_VERSION",
+      "src": "Vulnerability",
+      "dst": "Version",
+      "properties": []
+    },
+    {
+      "label": "BELONGS_TO",
+      "src": "Product",
+      "dst": "Vendor",
+      "properties": []
+    },
+    {
+      "label": "HAS_VERSION",
+      "src": "Product",
+      "dst": "Version",
+      "properties": []
+    },
+    {
+      "label": "HAS_SEVERITY",
+      "src": "Vulnerability",
+      "dst": "Severity",
+      "properties": []
+    },
+    {
+      "label": "HAS_WEAKNESS",
+      "src": "Vulnerability",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "REFERENCES",
+      "src": "Vulnerability",
+      "dst": "Reference",
+      "properties": []
+    },
+    {
+      "label": "IMPLEMENTS",
+      "src": "AttackPattern",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "CHILD_OF",
+      "src": "WeaknessType",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "CAN_PRECEDE",
+      "src": "WeaknessType",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "PEER_OF",
+      "src": "WeaknessType",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "CAN_ALSO_BE",
+      "src": "WeaknessType",
+      "dst": "WeaknessType",
+      "properties": []
+    },
+    {
+      "label": "REQUIRES",
+      "src": "WeaknessType",
+      "dst": "WeaknessType",
+      "properties": []
+    }
+  ]
+}

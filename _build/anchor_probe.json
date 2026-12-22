@@ -1,0 +1,815 @@
+{
+  "Q01": {
+    "params": {},
+    "n": 2,
+    "sample": [
+      {
+        "level": "HIGH",
+        "level_zh": "高危",
+        "n": 1459
+      },
+      {
+        "level": "CRITICAL",
+        "level_zh": "严重",
+        "n": 541
+      }
+    ]
+  },
+  "Q03": {
+    "params": {},
+    "n": 10,
+    "sample": [
+      {
+        "cwe": "CWE-787",
+        "name_zh": "越界写入",
+        "name": "Out-of-bounds Write",
+        "n": 259
+      },
+      {
+        "cwe": "CWE-89",
+        "name_zh": "SQL 注入",
+        "name": "Improper Neutralization of Special Elements used in an SQL Command",
+        "n": 255
+      },
+      {
+        "cwe": "CWE-121",
+        "name_zh": "栈缓冲区溢出",
+        "name": "Stack-based Buffer Overflow",
+        "n": 131
+      },
+      {
+        "cwe": "CWE-416",
+        "name_zh": "释放后使用（UAF）",
+        "name": "Use After Free",
+        "n": 123
+      },
+      {
+        "cwe": "CWE-22",
+        "name_zh": "路径遍历",
+        "name": "Improper Limitation of a Pathname to a Restricted Directory",
+        "n": 88
+      },
+      {
+        "cwe": "CWE-434",
+        "name_zh": "危险类型文件上传",
+        "name": "Unrestricted Upload of File with Dangerous Type",
+        "n": 80
+      }
+    ]
+  },
+  "Q04": {
+    "params": {
+      "cve": "CVE-2024-0182"
+    },
+    "n": 1,
+    "sample": [
+      {
+        "cve": "CVE-2024-0182",
+        "title": "A vulnerability was found in SourceCodester Engineers Online Portal 1.0 and classified as critical",
+        "score": 9.8,
+        "level": "CRITICAL",
+        "av": "N",
+        "published": "2024-01-01",
+        "n_products": 2,
+        "n_references": 2
+      }
+    ]
+  },
+  "Q06": {
+    "params": {
+      "cve": "CVE-2024-0182"
+    },
+    "n": 1,
+    "sample": [
+      {
+        "cwe": "CWE-89",
+        "name": "Improper Neutralization of Special Elements used in an SQL Command",
+        "name_zh": "SQL 注入",
+        "abstraction": "Base",
+        "depth": 3
+      }
+    ]
+  },
+  "Q11": {
+    "params": {
+      "cwe": "CWE-89"
+    },
+    "n": 6,
+    "sample": [
+      {
+        "capec": "CAPEC-108",
+        "name": "Command Line Execution through SQL Injection",
+        "severity": "Very High",
+        "likelihood": "Low"
+      },
+      {
+        "capec": "CAPEC-109",
+        "name": "Object Relational Mapping Injection",
+        "severity": "High",
+        "likelihood": "Low"
+      },
+      {
+        "capec": "CAPEC-110",
+        "name": "SQL Injection through SOAP Parameter Tampering",
+        "severity": "Very High",
+        "likelihood": "High"
+      },
+      {
+        "capec": "CAPEC-470",
+        "name": "Expanding Control over the Operating System from the Database",
+        "severity": "Very High",
+        "likelihood": null
+      },
+      {
+        "capec": "CAPEC-66",
+        "name": "SQL Injection",
+        "severity": "High",
+        "likelihood": "High"
+      },
+      {
+        "capec": "CAPEC-7",
+        "name": "Blind SQL Injection",
+        "severity": "High",
+        "likelihood": "High"
+      }
+    ]
+  },
+  "Q12": {
+    "params": {
+      "cve": "CVE-2024-0182"
+    },
+    "n": 6,
+    "sample": [
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-108",
+        "name": "Command Line Execution through SQL Injection"
+      },
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-109",
+        "name": "Object Relational Mapping Injection"
+      },
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-110",
+        "name": "SQL Injection through SOAP Parameter Tampering"
+      },
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-470",
+        "name": "Expanding Control over the Operating System from the Database"
+      },
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-66",
+        "name": "SQL Injection"
+      },
+      {
+        "cwe": "CWE-89",
+        "capec": "CAPEC-7",
+        "name": "Blind SQL Injection"
+      }
+    ]
+  },
+  "Q13": {
+    "params": {
+      "vendor_a": "cisco",
+      "vendor_b": "dell"
+    },
+    "n": 6,
+    "sample": [
+      {
+        "cwe": "CWE-502",
+        "name_zh": "不可信数据反序列化",
+        "n_a": 1,
+        "n_b": 1
+      },
+      {
+        "cwe": "CWE-20",
+        "name_zh": "输入验证不当",
+        "n_a": 1,
+        "n_b": 4
+      },
+      {
+        "cwe": "CWE-787",
+        "name_zh": "越界写入",
+        "n_a": 1,
+        "n_b": 1
+      },
+      {
+        "cwe": "CWE-22",
+        "name_zh": "路径遍历",
+        "n_a": 1,
+        "n_b": 2
+      },
+      {
+        "cwe": "CWE-23",
+        "name_zh": "相对路径遍历",
+        "n_a": 1,
+        "n_b": 1
+      },
+      {
+        "cwe": "CWE-427",
+        "name_zh": "不受控的搜索路径元素",
+        "n_a": 1,
+        "n_b": 3
+      }
+    ]
+  },
+  "Q14": {
+    "params": {
+      "vendor_a": "cisco",
+      "vendor_b": "dell"
+    },
+    "n": 1,
+    "sample": [
+      {
+        "hops": 6,
+        "chain": [
+          {
+            "name": "cisco",
+            "n_product": 107,
+            "id": "cisco",
+            "__label__": "Vendor"
+          },
+          {
+            "name": "cisco unified contact center enterprise",
+            "display_name": "Cisco Unified Contact Center Enterprise",
+            "vendor_id": "cisco",
+            "platform": "application",
+            "id": "cisco/cisco_unified_contact_center_enterprise",
+            "__label__": "Product"
+          },
+          {
+            "name": "CVE-2024-20253",
+            "title": "A vulnerability in multiple Cisco Unified Communications and Contact Center Solutions products could allow an unauthenticated, remote attacker to execute arbitr",
+            "description": "A vulnerability in multiple Cisco Unified Communications and Contact Center Solutions products could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to the improper processing of user-provided data that is being read into memory. An attacker could exploit this vulnerability by sending a crafted message to a listening port of an affected device. A successful exploit could allow the attacker to execute arbitrary commands on the underlying operating system with the privileges of the web services user. With access to the underlying operating system, the attacker could also establish root access on the affected device.",
+            "published": "2024-01-26",
+            "last_modified": "2026-06-17",
+            "year": "2024",
+            "status": "Modified",
+            "source": "psirt@cisco.com",
+            "severity": "CRITICAL",
+            "cvss_score": 10.0,
+            "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "cvss_version": "3.1",
+            "attack_vector": "N",
+            "attack_complexity": "L",
+            "privileges_required": "N",
+            "user_interaction": "N",
+            "scope": "C",
+            "confidentiality": "H",
+            "integrity": "H",
+            "availability": "H",
+            "n_references": 1,
+            "n_products": 7,
+            "n_weaknesses": 1,
+            "has_attack_pattern": 1,
+            "cwe_primary": "CWE-502",
+            "id": "CVE-2024-20253",
+            "__label__": "Vulnerability"
+          },
+          {
+            "name": "Deserialization of Untrusted Data",
+            "name_zh": "不可信数据反序列化",
+            "abstraction": "Base",
+            "status": "Draft",
+            "description": "The product deserializes untrusted data without sufficiently ensuring that the resulting data will be valid.",
+            "n_cve": 46,
+            "depth": 2,
+            "id": "CWE-502",
+            "__label__": "WeaknessType"
+          },
+          {
+            "name": "CVE-2024-28964",
+            "title": "Dell Common Event Enabler, version 8.9.10.0 and prior, contain an insecure deserialization vulnerability in CAVATools",
+            "description": "Dell Common Event Enabler, version 8.9.10.0 and prior, contain an insecure deserialization vulnerability in CAVATools. A local unauthenticated attacker could potentially exploit this vulnerability, leading to arbitrary code execution in the context of the logged in user. Exploitation of this issue requires a victim to open a malicious file.",
+            "published": "2024-06-12",
+            "last_modified": "2026-06-17",
+            "year": "2024",
+            "status": "Modified",
+            "source": "security_alert@emc.com",
+            "severity": "HIGH",
+            "cvss_score": 7.8,
+            "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+            "cvss_version": "3.1",
+            "attack_vector": "L",
+            "attack_complexity": "L",
+            "privileges_required": "N",
+            "user_interaction": "R",
+            "scope": "U",
+            "confidentiality": "H",
+            "integrity": "H",
+            "availability": "H",
+            "n_references": 1,
+            "n_products": 1,
+            "n_weaknesses": 1,
+            "has_attack_pattern": 1,
+            "cwe_primary": "CWE-502",
+            "id": "CVE-2024-28964",
+            "__label__": "Vulnerability"
+          },
+          {
+            "name": "common event enabler",
+            "display_name": "Common Event Enabler",
+            "vendor_id": "dell",
+            "platform": "application",
+            "id": "dell/common_event_enabler",
+            "__label__": "Product"
+          },
+          {
+            "name": "dell",
+            "n_product": 223,
+            "id": "dell",
+            "__label__": "Vendor"
+          }
+        ]
+      }
+    ]
+  },
+  "Q15": {
+    "params": {
+      "product": "tonybybell/gtkwave",
+      "version": "3.3.115"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "cve": "CVE-2023-35128",
+        "score": 7.8,
+        "product": "gtkwave"
+      },
+      {
+        "cve": "CVE-2023-35957",
+        "score": 7.8,
+        "product": "gtkwave"
+      },
+      {
+        "cve": "CVE-2023-35962",
+        "score": 7.8,
+        "product": "gtkwave"
+      },
+      {
+        "cve": "CVE-2023-35970",
+        "score": 7.8,
+        "product": "gtkwave"
+      },
+      {
+        "cve": "CVE-2023-35995",
+        "score": 7.8,
+        "product": "gtkwave"
+      },
+      {
+        "cve": "CVE-2023-36864",
+        "score": 7.8,
+        "product": "gtkwave"
+      }
+    ]
+  },
+  "Q17": {
+    "params": {},
+    "n": 10,
+    "sample": [
+      {
+        "domain": "github.com",
+        "n": 602
+      },
+      {
+        "domain": "vuldb.com",
+        "n": 331
+      },
+      {
+        "domain": "git.kernel.org",
+        "n": 185
+      },
+      {
+        "domain": "patchstack.com",
+        "n": 181
+      },
+      {
+        "domain": "zerodayinitiative.com",
+        "n": 134
+      },
+      {
+        "domain": "lists.debian.org",
+        "n": 117
+      }
+    ]
+  },
+  "Q18": {
+    "params": {},
+    "n": 10,
+    "sample": [
+      {
+        "vendor": "linux",
+        "products": 1,
+        "cves": 189
+      },
+      {
+        "vendor": "tenda",
+        "products": 42,
+        "cves": 85
+      },
+      {
+        "vendor": "sourcecodester",
+        "products": 42,
+        "cves": 81
+      },
+      {
+        "vendor": "fedoraproject",
+        "products": 3,
+        "cves": 64
+      },
+      {
+        "vendor": "google",
+        "products": 9,
+        "cves": 64
+      },
+      {
+        "vendor": "dlink",
+        "products": 39,
+        "cves": 48
+      }
+    ]
+  },
+  "Q20": {
+    "params": {},
+    "n": 6,
+    "sample": [
+      {
+        "month": "2024-01",
+        "n": 334
+      },
+      {
+        "month": "2024-02",
+        "n": 334
+      },
+      {
+        "month": "2024-03",
+        "n": 333
+      },
+      {
+        "month": "2024-04",
+        "n": 333
+      },
+      {
+        "month": "2024-05",
+        "n": 333
+      },
+      {
+        "month": "2024-06",
+        "n": 333
+      }
+    ]
+  },
+  "Q21": {
+    "params": {
+      "vendor": "cisco"
+    },
+    "n": 5,
+    "sample": [
+      {
+        "month": "2024-01",
+        "n": 2
+      },
+      {
+        "month": "2024-02",
+        "n": 3
+      },
+      {
+        "month": "2024-03",
+        "n": 4
+      },
+      {
+        "month": "2024-04",
+        "n": 3
+      },
+      {
+        "month": "2024-05",
+        "n": 1
+      }
+    ]
+  },
+  "Q22": {
+    "params": {
+      "cwe": "CWE-74"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "child": "CWE-89",
+        "name_zh": "SQL 注入",
+        "name": "Improper Neutralization of Special Elements used in an SQL Command",
+        "n_cve": 255
+      },
+      {
+        "child": "CWE-78",
+        "name_zh": "操作系统命令注入",
+        "name": "Improper Neutralization of Special Elements used in an OS Command",
+        "n_cve": 74
+      },
+      {
+        "child": "CWE-77",
+        "name_zh": "命令注入",
+        "name": "Improper Neutralization of Special Elements used in a Command",
+        "n_cve": 44
+      },
+      {
+        "child": "CWE-94",
+        "name_zh": "代码注入",
+        "name": "Improper Control of Generation of Code",
+        "n_cve": 37
+      },
+      {
+        "child": "CWE-79",
+        "name_zh": "跨站脚本（XSS）",
+        "name": "Improper Neutralization of Input During Web Page Generation",
+        "n_cve": 20
+      },
+      {
+        "child": "CWE-1236",
+        "name_zh": "CSV 公式注入",
+        "name": "Improper Neutralization of Formula Elements in a CSV File",
+        "n_cve": 4
+      }
+    ]
+  },
+  "Q23": {
+    "params": {
+      "vendor": "cisco"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "cwe": "CWE-352",
+        "name_zh": "跨站请求伪造（CSRF）",
+        "name": "Cross-Site Request Forgery",
+        "n": 2
+      },
+      {
+        "cwe": "CWE-284",
+        "name_zh": "访问控制不当",
+        "name": "Improper Access Control",
+        "n": 2
+      },
+      {
+        "cwe": "CWE-120",
+        "name_zh": "缓冲区复制时未检查输入长度",
+        "name": "Buffer Copy without Checking Size of Input",
+        "n": 2
+      },
+      {
+        "cwe": "CWE-502",
+        "name_zh": "不可信数据反序列化",
+        "name": "Deserialization of Untrusted Data",
+        "n": 1
+      },
+      {
+        "cwe": "CWE-20",
+        "name_zh": "输入验证不当",
+        "name": "Improper Input Validation",
+        "n": 1
+      },
+      {
+        "cwe": "CWE-460",
+        "name_zh": null,
+        "name": "Improper Cleanup on Thrown Exception",
+        "n": 1
+      }
+    ]
+  },
+  "Q08": {
+    "params": {
+      "vendor": "cisco"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "product": "cisco/ios_xe",
+        "product_name": "Cisco Aironet Access Point Software (IOS XE Controller)",
+        "n": 5
+      },
+      {
+        "product": "cisco/cisco_aironet_access_point_software",
+        "product_name": "Cisco Aironet Access Point Software",
+        "n": 2
+      },
+      {
+        "product": "cisco/wireless_lan_controller_software",
+        "product_name": "wireless lan controller software",
+        "n": 2
+      },
+      {
+        "product": "cisco/expressway",
+        "product_name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+        "n": 1
+      },
+      {
+        "product": "cisco/telepresence_video_communication_server_software",
+        "product_name": "telepresence_video_communication_server_software",
+        "n": 1
+      },
+      {
+        "product": "cisco/cisco_unified_contact_center_enterprise",
+        "product_name": "Cisco Unified Contact Center Enterprise",
+        "n": 1
+      }
+    ]
+  },
+  "Q09": {
+    "params": {
+      "vendor": "cisco",
+      "min_score": 9.0
+    },
+    "n": 1,
+    "sample": [
+      {
+        "cve": "CVE-2024-20253",
+        "score": 10.0,
+        "n_products": 7
+      }
+    ]
+  },
+  "Q16": {
+    "params": {
+      "keyword": "buffer overflow"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "cve": "CVE-2023-52309",
+        "score": 9.8,
+        "title": "Heap buffer overflow in paddle.repeat_interleave in PaddlePaddle before 2.6.0"
+      },
+      {
+        "cve": "CVE-2023-7221",
+        "score": 9.8,
+        "title": "A vulnerability was found in Totolink T6 4.1.9cu.5241_B20210923"
+      },
+      {
+        "cve": "CVE-2024-0536",
+        "score": 9.8,
+        "title": "A vulnerability, which was classified as critical, has been found in Tenda W9 1.0.0.7(4456)"
+      },
+      {
+        "cve": "CVE-2024-0540",
+        "score": 9.8,
+        "title": "A vulnerability was found in Tenda W9 1.0.0.7(4456)"
+      },
+      {
+        "cve": "CVE-2024-0572",
+        "score": 9.8,
+        "title": "A vulnerability, which was classified as critical, was found in Totolink LR1200GB 9.1.0u.6619_B20230130"
+      },
+      {
+        "cve": "CVE-2024-0576",
+        "score": 9.8,
+        "title": "A vulnerability was found in Totolink LR1200GB 9.1.0u.6619_B20230130"
+      }
+    ]
+  },
+  "Q19": {
+    "params": {
+      "cve": "CVE-2024-0182"
+    },
+    "n": 2,
+    "sample": [
+      {
+        "domain": "vuldb.com",
+        "url": "https://vuldb.com/?ctiid.249440",
+        "tags": "Permissions Required,Third Party Advisory"
+      },
+      {
+        "domain": "vuldb.com",
+        "url": "https://vuldb.com/?id.249440",
+        "tags": "Permissions Required,Third Party Advisory"
+      }
+    ]
+  },
+  "Q05": {
+    "params": {
+      "cve": "CVE-2024-0182"
+    },
+    "n": 2,
+    "sample": [
+      {
+        "vendor": "janobe",
+        "product": "janobe/engineers_online_portal",
+        "product_name": "engineers online portal"
+      },
+      {
+        "vendor": "sourcecodester",
+        "product": "sourcecodester/engineers_online_portal",
+        "product_name": "Engineers Online Portal"
+      }
+    ]
+  },
+  "Q02": {
+    "params": {},
+    "n": 4,
+    "sample": [
+      {
+        "av": "N",
+        "n": 1432,
+        "avg_score": 8.74
+      },
+      {
+        "av": "L",
+        "n": 492,
+        "avg_score": 7.7
+      },
+      {
+        "av": "A",
+        "n": 75,
+        "avg_score": 8.49
+      },
+      {
+        "av": "P",
+        "n": 1,
+        "avg_score": 7.6
+      }
+    ]
+  },
+  "Q07": {
+    "params": {
+      "cwe": "CWE-89"
+    },
+    "n": 5,
+    "sample": [
+      {
+        "ancestor": "CWE-943",
+        "name_zh": "数据查询逻辑注入",
+        "name": "Improper Neutralization of Special Elements in Data Query Logic",
+        "abstraction": "Class",
+        "hops": 1
+      },
+      {
+        "ancestor": "CWE-74",
+        "name_zh": "输出中和不当（注入）",
+        "name": "Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+        "abstraction": "Class",
+        "hops": 1
+      },
+      {
+        "ancestor": "CWE-74",
+        "name_zh": "输出中和不当（注入）",
+        "name": "Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+        "abstraction": "Class",
+        "hops": 2
+      },
+      {
+        "ancestor": "CWE-707",
+        "name_zh": "中和处理不当（Pillar）",
+        "name": "Improper Neutralization",
+        "abstraction": "Pillar",
+        "hops": 2
+      },
+      {
+        "ancestor": "CWE-707",
+        "name_zh": "中和处理不当（Pillar）",
+        "name": "Improper Neutralization",
+        "abstraction": "Pillar",
+        "hops": 3
+      }
+    ]
+  },
+  "Q10": {
+    "params": {
+      "cwe": "CWE-89"
+    },
+    "n": 10,
+    "sample": [
+      {
+        "cve": "CVE-2022-4961",
+        "score": 9.8,
+        "title": "A vulnerability was found in Weitong Mall 1.0.0"
+      },
+      {
+        "cve": "CVE-2023-30015",
+        "score": 9.8,
+        "title": "SQL Injection vulnerability in oretnom23 Judging Management System v1.0, allows remote attackers to execute arbitrary code and obtain sensitive information via "
+      },
+      {
+        "cve": "CVE-2023-38724",
+        "score": 9.8,
+        "title": "IBM Cognos Controller 10.4.1, 10.4.2, and 11.0.0 is vulnerable to SQL injection"
+      },
+      {
+        "cve": "CVE-2023-48118",
+        "score": 9.8,
+        "title": "SQL Injection vulnerability in Quest Analytics LLC IQCRM v.2023.9.5 allows a remote attacker to execute arbitrary code via a crafted request to the Common.svc W"
+      },
+      {
+        "cve": "CVE-2023-48788",
+        "score": 9.8,
+        "title": "A improper neutralization of special elements used in an sql command ('sql injection') in Fortinet FortiClientEMS version 7.2.0 through 7.2.2, FortiClientEMS 7."
+      },
+      {
+        "cve": "CVE-2023-50027",
+        "score": 9.8,
+        "title": "SQL Injection vulnerability in Buy Addons baproductzoommagnifier module for PrestaShop versions 1.0.16 and before, allows remote attackers to escalate privilege"
+      }
+    ]
+  }
+}

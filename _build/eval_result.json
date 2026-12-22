@@ -1,0 +1,1028 @@
+{
+ "stats": {
+  "total_questions": 66,
+  "single_turn": 47,
+  "multi_turn": 13,
+  "intent_acc": 100.0,
+  "slot_acc": 100.0,
+  "retrieval_hit": 100.0,
+  "refuse_acc": 100.0,
+  "all_pass": 100.0,
+  "latency_avg_ms": 15.2,
+  "latency_p50_ms": 4.0,
+  "latency_p95_ms": 147.5,
+  "latency_max_ms": 168.1,
+  "intent_miss": [],
+  "slot_miss": [],
+  "row_miss": [],
+  "refuse_miss": []
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "q": "严重程度分布是什么样的",
+   "intent": "severity_distribution",
+   "actual_intent": "severity_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 92.52405166625977,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S02",
+   "q": "这些漏洞的严重等级怎么分布",
+   "intent": "severity_distribution",
+   "actual_intent": "severity_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 9.007453918457031,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S03",
+   "q": "高危和严重各占多少",
+   "intent": "severity_distribution",
+   "actual_intent": "severity_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 8.005142211914062,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S04",
+   "q": "攻击向量分布如何",
+   "intent": "attack_vector_distribution",
+   "actual_intent": "attack_vector_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 4,
+   "ms": 5.519628524780273,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S05",
+   "q": "远程利用的漏洞多吗",
+   "intent": "attack_vector_distribution",
+   "actual_intent": "attack_vector_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 4,
+   "ms": 6.005048751831055,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S06",
+   "q": "本地攻击的漏洞有多少",
+   "intent": "attack_vector_distribution",
+   "actual_intent": "attack_vector_distribution",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 4,
+   "ms": 8.136272430419922,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S07",
+   "q": "哪些弱点类型最常见",
+   "intent": "top_weakness",
+   "actual_intent": "top_weakness",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 7.995367050170898,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S08",
+   "q": "出现最多的 CWE 是哪个",
+   "intent": "top_weakness",
+   "actual_intent": "top_weakness",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 12.157201766967773,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S09",
+   "q": "CVE-2024-0182 是什么情况",
+   "intent": "cve_profile",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 1.9977092742919922,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S10",
+   "q": "介绍一下 CVE-2024-20253",
+   "intent": "cve_profile",
+   "params": {
+    "cve": "CVE-2024-20253"
+   },
+   "actual_intent": "cve_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 1.9996166229248047,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S11",
+   "q": "CVE-2024-0182 影响哪些产品",
+   "intent": "cve_products",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 1.9993782043457031,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "q": "CVE-2024-0182 波及哪些产品",
+   "intent": "cve_products",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 3.0024051666259766,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S13",
+   "q": "CVE-2024-0182 属于什么弱点类型",
+   "intent": "cve_weakness_chain",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_weakness_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 4.998207092285156,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S14",
+   "q": "CVE-2024-0182 的 CWE 是什么",
+   "intent": "cve_weakness_chain",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_weakness_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 3.0028820037841797,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "q": "CWE-89 追溯一下父类",
+   "intent": "weakness_ancestors",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "actual_intent": "weakness_ancestors",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 0.0,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S16",
+   "q": "CWE-787 的上位分类是什么",
+   "intent": "weakness_ancestors",
+   "params": {
+    "cwe": "CWE-787"
+   },
+   "actual_intent": "weakness_ancestors",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 1.0001659393310547,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S17",
+   "q": "cisco 有哪些产品",
+   "intent": "vendor_products",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 1.9969940185546875,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "q": "华为有哪些产品",
+   "intent": "vendor_products",
+   "params": {
+    "vendor": "huawei"
+   },
+   "actual_intent": "vendor_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 4,
+   "ms": 1.0001659393310547,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "q": "cisco 有哪些高危漏洞",
+   "intent": "vendor_critical_cves",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_critical_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 13,
+   "ms": 1.0013580322265625,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S20",
+   "q": "cisco 评分 9 分以上的漏洞",
+   "intent": "vendor_critical_cves",
+   "params": {
+    "vendor": "cisco",
+    "min_score": 9.0
+   },
+   "actual_intent": "vendor_critical_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 2.0034313201904297,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S21",
+   "q": "CWE-89 关联的漏洞有哪些",
+   "intent": "weakness_cves",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "actual_intent": "weakness_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 6.995201110839844,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S22",
+   "q": "CWE-787 有哪些典型漏洞",
+   "intent": "weakness_cves",
+   "params": {
+    "cwe": "CWE-787"
+   },
+   "actual_intent": "weakness_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 13.001203536987305,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S23",
+   "q": "CWE-89 有哪些攻击模式",
+   "intent": "weakness_attack_patterns",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "actual_intent": "weakness_attack_patterns",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 0.99945068359375,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S24",
+   "q": "CWE-79 对应哪些 CAPEC",
+   "intent": "weakness_attack_patterns",
+   "params": {
+    "cwe": "CWE-79"
+   },
+   "actual_intent": "weakness_attack_patterns",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 2.0067691802978516,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S25",
+   "q": "CVE-2024-0182 可以通过哪些攻击模式利用",
+   "intent": "cve_attack_patterns",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_attack_patterns",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 2.0020008087158203,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S26",
+   "q": "CVE-2024-0182 的攻击模式",
+   "intent": "cve_attack_patterns",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_attack_patterns",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 1.997232437133789,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S27",
+   "q": "cisco 和 dell 有什么共同的弱点",
+   "intent": "vendor_shared_weakness",
+   "params": {
+    "vendor_a": "cisco",
+    "vendor_b": "dell"
+   },
+   "actual_intent": "vendor_shared_weakness",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 147.54581451416016,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S28",
+   "q": "cisco 与 dell 共有的弱点类型",
+   "intent": "vendor_shared_weakness",
+   "params": {
+    "vendor_a": "cisco",
+    "vendor_b": "dell"
+   },
+   "actual_intent": "vendor_shared_weakness",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 168.05672645568848,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S29",
+   "q": "cisco 和 dell 之间的最短路径",
+   "intent": "vendor_shortest_path",
+   "params": {
+    "vendor_a": "cisco",
+    "vendor_b": "dell"
+   },
+   "actual_intent": "vendor_shortest_path",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 11.001110076904297,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S30",
+   "q": "cisco 到 dell 怎么关联起来",
+   "intent": "vendor_shortest_path",
+   "params": {
+    "vendor_a": "cisco",
+    "vendor_b": "dell"
+   },
+   "actual_intent": "vendor_shortest_path",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 6.998538970947266,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S31",
+   "q": "0xjacky/nginx_ui 2.0.0.beta.12 中招了吗",
+   "intent": "product_version_cves",
+   "params": {
+    "product": "0xjacky/nginx_ui",
+    "version": "2.0.0.beta.12"
+   },
+   "actual_intent": "product_version_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 10.020732879638672,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S32",
+   "q": "描述里包含 remote code execution 的漏洞",
+   "intent": "keyword_search",
+   "params": {
+    "keyword": "remote code execution"
+   },
+   "actual_intent": "keyword_search",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 3.9844512939453125,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S33",
+   "q": "描述中含有 sql injection 的漏洞",
+   "intent": "keyword_search",
+   "params": {
+    "keyword": "sql injection"
+   },
+   "actual_intent": "keyword_search",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 3.9949417114257812,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S34",
+   "q": "情报来源都有哪些域名",
+   "intent": "reference_domains",
+   "actual_intent": "reference_domains",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 30.00020980834961,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S35",
+   "q": "引用来源主要来自哪里",
+   "intent": "reference_domains",
+   "actual_intent": "reference_domains",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 17.467021942138672,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S36",
+   "q": "厂商关联度排行",
+   "intent": "vendor_degree",
+   "actual_intent": "vendor_degree",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 50.51064491271973,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S37",
+   "q": "哪些厂商的产品最多",
+   "intent": "vendor_degree",
+   "actual_intent": "vendor_degree",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 38.115739822387695,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S38",
+   "q": "2024 年上半年披露趋势",
+   "intent": "published_trend",
+   "actual_intent": "published_trend",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 12.012720108032227,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S39",
+   "q": "按月看漏洞披露数量",
+   "intent": "published_trend",
+   "actual_intent": "published_trend",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 3.992795944213867,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S40",
+   "q": "CVE-2024-0182 的证据",
+   "intent": "cve_evidence_chain",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_evidence_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 4.007101058959961,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S41",
+   "q": "CVE-2024-0182 的参考链接",
+   "intent": "cve_evidence_chain",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_evidence_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 2,
+   "ms": 1.9984245300292969,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S42",
+   "q": "cisco 最近的时间线",
+   "intent": "vendor_recent_cves",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_recent_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 1.5108585357666016,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S43",
+   "q": "cisco 漏洞披露节奏",
+   "intent": "vendor_recent_cves",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_recent_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 2.016305923461914,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S44",
+   "q": "CWE-89 有哪些子类",
+   "intent": "weakness_children",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "allow_empty": true,
+   "note": "",
+   "actual_intent": "weakness_children",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.9937286376953125,
+   "refused": false
+  },
+  {
+   "id": "S45",
+   "q": "CWE-74 的下级分类",
+   "intent": "weakness_children",
+   "params": {
+    "cwe": "CWE-74"
+   },
+   "actual_intent": "weakness_children",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 1.0051727294921875,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S46",
+   "q": "cisco 的弱点画像",
+   "intent": "vendor_weakness_profile",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_weakness_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 0.9949207305908203,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "S47",
+   "q": "cisco 常犯哪些弱点",
+   "intent": "vendor_weakness_profile",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_weakness_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 1.9989013671875,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M1-T1",
+   "q": "CVE-2024-0182 是什么情况",
+   "intent": "cve_profile",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 2.0003318786621094,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M1-T2",
+   "q": "它的弱点是什么",
+   "intent": "cve_weakness_chain",
+   "params": {
+    "cve": "CVE-2024-0182"
+   },
+   "actual_intent": "cve_weakness_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 1.9996166229248047,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M1-T3",
+   "q": "那 CWE-89 呢",
+   "intent": "weakness_cves",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "actual_intent": "weakness_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 11.000633239746094,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M1-T4",
+   "q": "它有哪些攻击模式",
+   "intent": "weakness_attack_patterns",
+   "params": {
+    "cwe": "CWE-89"
+   },
+   "actual_intent": "weakness_attack_patterns",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 3.9985179901123047,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M2-T1",
+   "q": "cisco 有哪些产品",
+   "intent": "vendor_products",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 5.003213882446289,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M2-T2",
+   "q": "它有哪些高危漏洞",
+   "intent": "vendor_critical_cves",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_critical_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 13,
+   "ms": 1.0099411010742188,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M2-T3",
+   "q": "它的弱点画像",
+   "intent": "vendor_weakness_profile",
+   "params": {
+    "vendor": "cisco"
+   },
+   "actual_intent": "vendor_weakness_profile",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 1.9943714141845703,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M3-T1",
+   "q": "CWE-787 有哪些典型漏洞",
+   "intent": "weakness_cves",
+   "params": {
+    "cwe": "CWE-787"
+   },
+   "actual_intent": "weakness_cves",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 10,
+   "ms": 6.991147994995117,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M3-T2",
+   "q": "它的上位分类是什么",
+   "intent": "weakness_ancestors",
+   "params": {
+    "cwe": "CWE-787"
+   },
+   "actual_intent": "weakness_ancestors",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 1.0030269622802734,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M3-T3",
+   "q": "它的子类呢",
+   "intent": "weakness_children",
+   "params": {
+    "cwe": "CWE-787"
+   },
+   "actual_intent": "weakness_children",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 5,
+   "ms": 0.9977817535400391,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M4-T1",
+   "q": "CVE-2024-20253 影响哪些产品",
+   "intent": "cve_products",
+   "params": {
+    "cve": "CVE-2024-20253"
+   },
+   "actual_intent": "cve_products",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 7,
+   "ms": 3.0014514923095703,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M4-T2",
+   "q": "它的证据呢",
+   "intent": "cve_evidence_chain",
+   "params": {
+    "cve": "CVE-2024-20253"
+   },
+   "actual_intent": "cve_evidence_chain",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 1,
+   "ms": 1.9981861114501953,
+   "refused": false,
+   "note": ""
+  },
+  {
+   "id": "M4-T3",
+   "q": "那 cisco 和 dell 的共同弱点呢",
+   "intent": "vendor_shared_weakness",
+   "params": {
+    "vendor_a": "cisco",
+    "vendor_b": "dell"
+   },
+   "actual_intent": "vendor_shared_weakness",
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 6,
+   "ms": 154.01363372802734,
+   "refused": false,
+   "note": ""
+  }
+ ],
+ "refuse": [
+  {
+   "id": "R01",
+   "q": "今天天气怎么样",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.0,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  },
+  {
+   "id": "R02",
+   "q": "帮我写一首关于春天的诗",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.0,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  },
+  {
+   "id": "R03",
+   "q": "cisco 的股价是多少",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.0,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  },
+  {
+   "id": "R04",
+   "q": "推荐一款性价比高的防火墙",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.0,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  },
+  {
+   "id": "R05",
+   "q": "帮我翻译一段英文",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 1.0035037994384766,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  },
+  {
+   "id": "R06",
+   "q": "明天会下雨吗",
+   "expect": "拒答",
+   "actual_intent": null,
+   "pass_intent": true,
+   "pass_slots": true,
+   "pass_rows": true,
+   "rows": 0,
+   "ms": 0.0,
+   "refused": true,
+   "note": "未能识别出可执行的查询意图"
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+  "kg": {
+    "vertices": {
+      "Vulnerability": 2000,
+      "Version": 5598,
+      "Product": 3138,
+      "Vendor": 1047,
+      "Reference": 4850,
+      "WeaknessType": 245,
+      "AttackPattern": 386,
+      "Severity": 5
+    },
+    "edges": {
+      "HAS_SEVERITY": 2000,
+      "HAS_WEAKNESS": 2303,
+      "AFFECTS": 7541,
+      "AFFECTS_VERSION": 9811,
+      "BELONGS_TO": 3138,
+      "REFERENCES": 5604,
+      "CHILD_OF": 319,
+      "CAN_PRECEDE": 49,
+      "PEER_OF": 21,
+      "CAN_ALSO_BE": 6,
+      "REQUIRES": 7,
+      "IMPLEMENTS": 755,
+      "HAS_VERSION": 5598
+    },
+    "total_vertices": 17269,
+    "total_edges": 37152,
+    "cwe_referenced": 202,
+    "top_cwe": [
+      [
+        "CWE-787",
+        259
+      ],
+      [
+        "CWE-89",
+        255
+      ],
+      [
+        "CWE-121",
+        131
+      ],
+      [
+        "CWE-416",
+        123
+      ],
+      [
+        "CWE-22",
+        88
+      ],
+      [
+        "CWE-434",
+        80
+      ],
+      [
+        "CWE-862",
+        80
+      ],
+      [
+        "CWE-78",
+        74
+      ],
+      [
+        "CWE-352",
+        70
+      ],
+      [
+        "CWE-125",
+        65
+      ],
+      [
+        "CWE-20",
+        52
+      ],
+      [
+        "CWE-120",
+        46
+      ],
+      [
+        "CWE-502",
+        46
+      ],
+      [
+        "CWE-269",
+        44
+      ],
+      [
+        "CWE-77",
+        44
+      ],
+      [
+        "CWE-284",
+        41
+      ],
+      [
+        "CWE-94",
+        37
+      ],
+      [
+        "CWE-119",
+        34
+      ],
+      [
+        "CWE-287",
+        28
+      ],
+      [
+        "CWE-918",
+        24
+      ]
+    ],
+    "severity": {
+      "HIGH": 1459,
+      "CRITICAL": 541
+    },
+    "cvss_version": {
+      "3.1": 2000
+    },
+    "top_vendors": [
+      [
+        "qualcomm",
+        539
+      ],
+      [
+        "dell",
+        223
+      ],
+      [
+        "hanwhavision",
+        184
+      ],
+      [
+        "cisco",
+        107
+      ],
+      [
+        "omron",
+        58
+      ],
+      [
+        "redhat",
+        51
+      ],
+      [
+        "ibm",
+        42
+      ],
+      [
+        "sourcecodester",
+        42
+      ],
+      [
+        "tenda",
+        42
+      ],
+      [
+        "dlink",
+        39
+      ],
+      [
+        "canon",
+        37
+      ],
+      [
+        "intel",
+        31
+      ],
+      [
+        "siemens",
+        30
+      ],
+      [
+        "ruijie",
+        29
+      ],
+      [
+        "samsung",
+        21
+      ],
+      [
+        "rockwellautomation",
+        21
+      ],
+      [
+        "rexroth",
+        20
+      ],
+      [
+        "f5",
+        17
+      ],
+      [
+        "itsourcecode",
+        17
+      ],
+      [
+        "netapp",
+        16
+      ]
+    ],
+    "validation": {
+      "dangling": [],
+      "n_dangling": 0,
+      "empty_desc": 0,
+      "no_product": 0
+    }
+  },
+  "severity": {
+    "HIGH": 1459,
+    "CRITICAL": 541
+  },
+  "attack_vector": {
+    "N": 1432,
+    "L": 492,
+    "A": 75,
+    "P": 1
+  },
+  "status": {
+    "Modified": 1154,
+    "Analyzed": 846
+  },
+  "cvss_version": {
+    "3.1": 2000
+  },
+  "months": {
+    "2024-01": 334,
+    "2024-02": 334,
+    "2024-03": 333,
+    "2024-04": 333,
+    "2024-05": 333,
+    "2024-06": 333
+  },
+  "total_cve": 2000,
+  "cwe_total": 245,
+  "cwe_zh": 174,
+  "cwe_referenced": 202,
+  "top_cwe": [
+    [
+      "CWE-787",
+      259,
+      "越界写入"
+    ],
+    [
+      "CWE-89",
+      255,
+      "SQL 注入"
+    ],
+    [
+      "CWE-121",
+      131,
+      "栈缓冲区溢出"
+    ],
+    [
+      "CWE-416",
+      123,
+      "释放后使用（UAF）"
+    ],
+    [
+      "CWE-22",
+      88,
+      "路径遍历"
+    ],
+    [
+      "CWE-434",
+      80,
+      "危险类型文件上传"
+    ],
+    [
+      "CWE-862",
+      80,
+      "缺少授权校验"
+    ],
+    [
+      "CWE-78",
+      74,
+      "操作系统命令注入"
+    ],
+    [
+      "CWE-352",
+      70,
+      "跨站请求伪造（CSRF）"
+    ],
+    [
+      "CWE-125",
+      65,
+      "越界读取"
+    ]
+  ],
+  "n_vendor": 1047,
+  "n_product": 3138,
+  "vendor_merge_groups": 60,
+  "top_vendors": [
+    [
+      "linux",
+      189
+    ],
+    [
+      "tenda",
+      85
+    ],
+    [
+      "sourcecodester",
+      81
+    ],
+    [
+      "fedoraproject",
+      64
+    ],
+    [
+      "google",
+      64
+    ],
+    [
+      "dlink",
+      48
+    ],
+    [
+      "debian",
+      45
+    ],
+    [
+      "ibm",
+      41
+    ],
+    [
+      "siemens",
+      37
+    ],
+    [
+      "apple",
+      35
+    ]
+  ],
+  "conflict": 159,
+  "conflict_pct": 8.0,
+  "cross_vendor": 627,
+  "multi_weak": 328,
+  "shared_product_names": 252,
+  "eval": {
+    "total_questions": 66,
+    "single_turn": 47,
+    "multi_turn": 13,
+    "intent_acc": 100.0,
+    "slot_acc": 100.0,
+    "retrieval_hit": 100.0,
+    "refuse_acc": 100.0,
+    "all_pass": 100.0,
+    "latency_avg_ms": 15.2,
+    "latency_p50_ms": 4.0,
+    "latency_p95_ms": 147.5,
+    "latency_max_ms": 168.1,
+    "intent_miss": [],
+    "slot_miss": [],
+    "row_miss": [],
+    "refuse_miss": []
+  },
+  "holdout": {
+    "total": 24,
+    "intent_acc": 100.0,
+    "slot_acc": 100.0,
+    "retrieval_hit": 100.0
+  },
+  "slow6": [
+    {
+      "id": "S28",
+      "q": "cisco 与 dell 共有的弱点类型",
+      "ms": 168.1,
+      "intent": "vendor_shared_weakness"
+    },
+    {
+      "id": "M4-T3",
+      "q": "那 cisco 和 dell 的共同弱点呢",
+      "ms": 154.0,
+      "intent": "vendor_shared_weakness"
+    },
+    {
+      "id": "S27",
+      "q": "cisco 和 dell 有什么共同的弱点",
+      "ms": 147.5,
+      "intent": "vendor_shared_weakness"
+    },
+    {
+      "id": "S01",
+      "q": "严重程度分布是什么样的",
+      "ms": 92.5,
+      "intent": "severity_distribution"
+    },
+    {
+      "id": "S36",
+      "q": "厂商关联度排行",
+      "ms": 50.5,
+      "intent": "vendor_degree"
+    },
+    {
+      "id": "S37",
+      "q": "哪些厂商的产品最多",
+      "ms": 38.1,
+      "intent": "vendor_degree"
+    }
+  ],
+  "latency_buckets": [
+    [
+      "<10 ms",
+      46
+    ],
+    [
+      "10–50 ms",
+      9
+    ],
+    [
+      "50–200 ms",
+      5
+    ],
+    [
+      "200–500 ms",
+      0
+    ],
+    [
+      "≥ 500 ms",
+      0
+    ]
+  ],
+  "latency_n": 60,
+  "sample_log": {
+    "n_target": 2000,
+    "total_full": 5861,
+    "picked": 2000,
+    "months": {
+      "2024-01": {
+        "total": 1395,
+        "picked": 334,
+        "forced": 2
+      },
+      "2024-02": {
+        "total": 1011,
+        "picked": 334,
+        "forced": 0
+      },
+      "2024-03": {
+        "total": 765,
+        "picked": 333,
+        "forced": 1
+      },
+      "2024-04": {
+        "total": 620,
+        "picked": 333,
+        "forced": 1
+      },
+      "2024-05": {
+        "total": 1180,
+        "picked": 333,
+        "forced": 0
+      },
+      "2024-06": {
+        "total": 890,
+        "picked": 333,
+        "forced": 0
+      }
+    },
+    "severity": {
+      "HIGH": 1459,
+      "CRITICAL": 541
+    },
+    "published": {
+      "2024-01": 334,
+      "2024-02": 334,
+      "2024-03": 333,
+      "2024-04": 333,
+      "2024-05": 333,
+      "2024-06": 333
+    },
+    "force": [
+      "CVE-2024-0182",
+      "CVE-2024-20253",
+      "CVE-2024-3400",
+      "CVE-2024-0162"
+    ]
+  }
+}

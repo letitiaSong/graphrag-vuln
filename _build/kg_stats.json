@@ -1,0 +1,207 @@
+{
+  "vertices": {
+    "Vulnerability": 2000,
+    "Version": 5598,
+    "Product": 3138,
+    "Vendor": 1047,
+    "Reference": 4850,
+    "WeaknessType": 245,
+    "AttackPattern": 386,
+    "Severity": 5
+  },
+  "edges": {
+    "HAS_SEVERITY": 2000,
+    "HAS_WEAKNESS": 2303,
+    "AFFECTS": 7541,
+    "AFFECTS_VERSION": 9811,
+    "BELONGS_TO": 3138,
+    "REFERENCES": 5604,
+    "CHILD_OF": 319,
+    "CAN_PRECEDE": 49,
+    "PEER_OF": 21,
+    "CAN_ALSO_BE": 6,
+    "REQUIRES": 7,
+    "IMPLEMENTS": 755,
+    "HAS_VERSION": 5598
+  },
+  "total_vertices": 17269,
+  "total_edges": 37152,
+  "cwe_referenced": 202,
+  "top_cwe": [
+    [
+      "CWE-787",
+      259
+    ],
+    [
+      "CWE-89",
+      255
+    ],
+    [
+      "CWE-121",
+      131
+    ],
+    [
+      "CWE-416",
+      123
+    ],
+    [
+      "CWE-22",
+      88
+    ],
+    [
+      "CWE-434",
+      80
+    ],
+    [
+      "CWE-862",
+      80
+    ],
+    [
+      "CWE-78",
+      74
+    ],
+    [
+      "CWE-352",
+      70
+    ],
+    [
+      "CWE-125",
+      65
+    ],
+    [
+      "CWE-20",
+      52
+    ],
+    [
+      "CWE-120",
+      46
+    ],
+    [
+      "CWE-502",
+      46
+    ],
+    [
+      "CWE-269",
+      44
+    ],
+    [
+      "CWE-77",
+      44
+    ],
+    [
+      "CWE-284",
+      41
+    ],
+    [
+      "CWE-94",
+      37
+    ],
+    [
+      "CWE-119",
+      34
+    ],
+    [
+      "CWE-287",
+      28
+    ],
+    [
+      "CWE-918",
+      24
+    ]
+  ],
+  "severity": {
+    "HIGH": 1459,
+    "CRITICAL": 541
+  },
+  "cvss_version": {
+    "3.1": 2000
+  },
+  "top_vendors": [
+    [
+      "qualcomm",
+      539
+    ],
+    [
+      "dell",
+      223
+    ],
+    [
+      "hanwhavision",
+      184
+    ],
+    [
+      "cisco",
+      107
+    ],
+    [
+      "omron",
+      58
+    ],
+    [
+      "redhat",
+      51
+    ],
+    [
+      "ibm",
+      42
+    ],
+    [
+      "sourcecodester",
+      42
+    ],
+    [
+      "tenda",
+      42
+    ],
+    [
+      "dlink",
+      39
+    ],
+    [
+      "canon",
+      37
+    ],
+    [
+      "intel",
+      31
+    ],
+    [
+      "siemens",
+      30
+    ],
+    [
+      "ruijie",
+      29
+    ],
+    [
+      "samsung",
+      21
+    ],
+    [
+      "rockwellautomation",
+      21
+    ],
+    [
+      "rexroth",
+      20
+    ],
+    [
+      "f5",
+      17
+    ],
+    [
+      "itsourcecode",
+      17
+    ],
+    [
+      "netapp",
+      16
+    ]
+  ],
+  "validation": {
+    "dangling": [],
+    "n_dangling": 0,
+    "empty_desc": 0,
+    "no_product": 0
+  }
+}

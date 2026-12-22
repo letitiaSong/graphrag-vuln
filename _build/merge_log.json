@@ -1,0 +1,302 @@
+[
+ {
+  "from": "trianglemicroworks",
+  "to": "triangle_microworks",
+  "products": 1
+ },
+ {
+  "from": "longwatchstudio",
+  "to": "long_watch_studio",
+  "products": 3
+ },
+ {
+  "from": "paulclark",
+  "to": "paul_clark",
+  "products": 1
+ },
+ {
+  "from": "pingidentity",
+  "to": "ping_identity",
+  "products": 1
+ },
+ {
+  "from": "brainstormforce",
+  "to": "brainstorm_force",
+  "products": 1
+ },
+ {
+  "from": "inductiveautomation",
+  "to": "inductive_automation",
+  "products": 1
+ },
+ {
+  "from": "theme_fusion",
+  "to": "themefusion",
+  "products": 1
+ },
+ {
+  "from": "tp_link",
+  "to": "tplink",
+  "products": 1
+ },
+ {
+  "from": "pandorafms",
+  "to": "pandora_fms",
+  "products": 1
+ },
+ {
+  "from": "wpmudev",
+  "to": "wpmu_dev",
+  "products": 1
+ },
+ {
+  "from": "trendmicro",
+  "to": "trend_micro",
+  "products": 3
+ },
+ {
+  "from": "wensolutions",
+  "to": "wen_solutions",
+  "products": 1
+ },
+ {
+  "from": "hanwha_vision",
+  "to": "hanwhavision",
+  "products": 1
+ },
+ {
+  "from": "nlnet_labs",
+  "to": "nlnetlabs",
+  "products": 1
+ },
+ {
+  "from": "atlasgondal",
+  "to": "atlas_gondal",
+  "products": 1
+ },
+ {
+  "from": "thrivethemes",
+  "to": "thrive_themes",
+  "products": 1
+ },
+ {
+  "from": "coolplugins",
+  "to": "cool_plugins",
+  "products": 1
+ },
+ {
+  "from": "wpjobportal",
+  "to": "wp_job_portal",
+  "products": 1
+ },
+ {
+  "from": "briandgoad",
+  "to": "brian_d_goad",
+  "products": 1
+ },
+ {
+  "from": "yevhenkotelnytskyi",
+  "to": "yevhen_kotelnytskyi",
+  "products": 1
+ },
+ {
+  "from": "nozominetworks",
+  "to": "nozomi_networks",
+  "products": 2
+ },
+ {
+  "from": "mitsubishielectric",
+  "to": "mitsubishi_electric",
+  "products": 1
+ },
+ {
+  "from": "wpstaging",
+  "to": "wp_staging",
+  "products": 1
+ },
+ {
+  "from": "mintplexlabs",
+  "to": "mintplex_labs",
+  "products": 1
+ },
+ {
+  "from": "eurosoftsp_zo_o",
+  "to": "eurosoft_sp_z_o_o",
+  "products": 1
+ },
+ {
+  "from": "badger_meter",
+  "to": "badgermeter",
+  "products": 1
+ },
+ {
+  "from": "cms_made_simple",
+  "to": "cmsmadesimple",
+  "products": 1
+ },
+ {
+  "from": "vanderschaar_lab",
+  "to": "van_der_schaar_lab",
+  "products": 1
+ },
+ {
+  "from": "hitachienergy",
+  "to": "hitachi_energy",
+  "products": 2
+ },
+ {
+  "from": "zenmlio",
+  "to": "zenml_io",
+  "products": 1
+ },
+ {
+  "from": "atakanau",
+  "to": "atakan_au",
+  "products": 1
+ },
+ {
+  "from": "rockwell_automation",
+  "to": "rockwellautomation",
+  "products": 8
+ },
+ {
+  "from": "hitronsystems",
+  "to": "hitron_systems",
+  "products": 1
+ },
+ {
+  "from": "wpswings",
+  "to": "wp_swings",
+  "products": 1
+ },
+ {
+  "from": "benjaminrojas",
+  "to": "benjamin_rojas",
+  "products": 1
+ },
+ {
+  "from": "panda_xgo",
+  "to": "pandaxgo",
+  "products": 1
+ },
+ {
+  "from": "phoenixcontact",
+  "to": "phoenix_contact",
+  "products": 4
+ },
+ {
+  "from": "olivethemes",
+  "to": "olive_themes",
+  "products": 1
+ },
+ {
+  "from": "peeringmanager",
+  "to": "peering_manager",
+  "products": 1
+ },
+ {
+  "from": "extendthemes",
+  "to": "extend_themes",
+  "products": 1
+ },
+ {
+  "from": "repute_infosystems",
+  "to": "reputeinfosystems",
+  "products": 1
+ },
+ {
+  "from": "maxfoundry",
+  "to": "max_foundry",
+  "products": 1
+ },
+ {
+  "from": "crmperks",
+  "to": "crm_perks",
+  "products": 1
+ },
+ {
+  "from": "wptravelengine",
+  "to": "wp_travel_engine",
+  "products": 1
+ },
+ {
+  "from": "slicedinvoices",
+  "to": "sliced_invoices",
+  "products": 1
+ },
+ {
+  "from": "easydigitaldownloads",
+  "to": "easy_digital_downloads",
+  "products": 1
+ },
+ {
+  "from": "fredericgilles",
+  "to": "frederic_gilles",
+  "products": 1
+ },
+ {
+  "from": "blossomthemes",
+  "to": "blossom_themes",
+  "products": 2
+ },
+ {
+  "from": "evergreencontentposter",
+  "to": "evergreen_content_poster",
+  "products": 1
+ },
+ {
+  "from": "paloaltonetworks",
+  "to": "palo_alto_networks",
+  "products": 1
+ },
+ {
+  "from": "awplife",
+  "to": "a_wp_life",
+  "products": 1
+ },
+ {
+  "from": "davekiss",
+  "to": "dave_kiss",
+  "products": 1
+ },
+ {
+  "from": "open_telemetry",
+  "to": "opentelemetry",
+  "products": 1
+ },
+ {
+  "from": "openquantumsafe",
+  "to": "open_quantum_safe",
+  "products": 1
+ },
+ {
+  "from": "fujielectric",
+  "to": "fuji_electric",
+  "products": 1
+ },
+ {
+  "from": "membershipsoftware",
+  "to": "membership_software",
+  "products": 1
+ },
+ {
+  "from": "salonbookingsystem",
+  "to": "salon_booking_system",
+  "products": 1
+ },
+ {
+  "from": "lightningai",
+  "to": "lightning_ai",
+  "products": 1
+ },
+ {
+  "from": "summarsoftware",
+  "to": "summar_software",
+  "products": 1
+ },
+ {
+  "from": "deepseaelectronics",
+  "to": "deep_sea_electronics",
+  "products": 1
+ }
+]

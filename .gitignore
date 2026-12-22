@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 采集/构建/评测的中间产物（可重新生成，但本项目保留 _build 便于核对）
+# _build/
+
+# 截图用的临时浏览器 profile 与抽帧目录
+_edgeprof*/
+_dom/
+_frames/
+
+# 演示视频的中间音轨（由 scripts/make_demo_narration.ps1 重新生成）
+_video/audio/
+_video/narration.wav
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 依赖
+node_modules/
+
+# Office / Word 临时文件
+~\$*
+~WRL*.tmp

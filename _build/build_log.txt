@@ -1,0 +1,7 @@
+[目录] CWE 985 个弱点 / 1479 条关系；CAPEC 615 个攻击模式 / 1214 条关系
+[解析] 原始漏洞条目 2000，保留（有 CVSS 评分）2000，丢弃无评分 0
+[漏洞] 2000 条；受影响产品 3198 个；版本节点 5631 个；affected 厂商继承 288 次
+[弱点] 被引用 202 个 CWE，连同祖先共 245 个节点；关系 402 条
+[攻击模式] 关联到图谱弱点的 CAPEC 节点 386 个，IMPLEMENTS 关系 755 条
+[融合] 合并厂商 60 组，示例：trianglemicroworks→triangle_microworks; longwatchstudio→long_watch_studio; paulclark→paul_clark; pingidentity→ping_identity; brainstormforce→brainstorm_force; inductiveautomation→inductive_automation; theme_fusion→themefusion; tp_link→tplink
+[校验] 节点总数 17269，边总数 37152，悬空端点 0，无描述漏洞 0，无受影响产品的漏洞 0

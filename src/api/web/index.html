@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漏洞知识图谱 GraphRAG 智能问答系统</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">◈</span>
+    <div>
+      <h1>漏洞知识图谱 GraphRAG 智能问答系统</h1>
+      <p class="sub">NVD CVE × MITRE CWE/CAPEC · 证据可溯源 · 多轮对话 · 关联分析</p>
+    </div>
+  </div>
+  <div class="metrics" id="metrics">
+    <div class="metric"><b id="m-node">-</b><span>节点</span></div>
+    <div class="metric"><b id="m-edge">-</b><span>关系</span></div>
+    <div class="metric"><b id="m-query">-</b><span>预置查询</span></div>
+    <div class="metric"><b id="m-backend">-</b><span>图后端</span></div>
+  </div>
+</header>
+
+<main class="layout">
+  <!-- 左：功能导航 -->
+  <aside class="panel left">
+    <h2>业务场景</h2>
+    <ul class="scn">
+      <li><i>E</i><div><b>高可信知识问答</b><span>结论带证据编号，冲突与缺口显式提示，查不到就拒答</span></div></li>
+      <li><i>C</i><div><b>对话式智能工作台</b><span>多轮追问、指代消解、上下文槽位继承</span></div></li>
+      <li><i>F</i><div><b>复杂关联分析</b><span>最短路径、度中心性、跨厂商共同弱点</span></div></li>
+    </ul>
+
+    <h2>示例问题 <small>点击填入</small></h2>
+    <div class="chips" id="samples"></div>
+
+    <h2>查询注册表 <small id="q-count"></small></h2>
+    <div class="qlist" id="qlist"></div>
+  </aside>
+
+  <!-- 中：对话与回答 -->
+  <section class="panel center">
+    <div class="chat" id="chat">
+      <div class="msg sys">
+        <div class="bubble">你好，我是漏洞知识图谱助手。可以问我「严重程度分布」「CWE-89 关联哪些漏洞」
+          「cisco 和 dell 之间的最短路径」，也可以先问一个漏洞再追问「它的弱点是什么」。</div>
+      </div>
+    </div>
+    <form class="askbar" id="askbar">
+      <input id="q" autocomplete="off" placeholder="输入问题，例如：CVE-2024-0182 可以通过哪些攻击模式利用">
+      <button type="submit" id="send">提问</button>
+      <button type="button" class="ghost" id="reset" title="清空上下文">重置</button>
+    </form>
+  </section>
+
+  <!-- 右：证据与图谱 -->
+  <aside class="panel right">
+    <div class="tabs">
+      <button class="tab on" data-tab="graph">关联视图</button>
+      <button class="tab" data-tab="evidence">证据溯源</button>
+      <button class="tab" data-tab="trace">检索轨迹</button>
+    </div>
+
+    <div class="tabpane on" id="pane-graph">
+      <div class="graph-head">
+        <input id="graph-cve" placeholder="CVE-2024-0182" spellcheck="false">
+        <button id="graph-go">绘制</button>
+      </div>
+      <svg id="graph" viewBox="0 0 460 520" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="legend">
+        <span><i style="background:#e05d5d"></i>漏洞</span>
+        <span><i style="background:#e0a54a"></i>弱点</span>
+        <span><i style="background:#4a9fe0"></i>产品</span>
+        <span><i style="background:#6fbf73"></i>厂商</span>
+        <span><i style="background:#9b7bd4"></i>攻击模式</span>
+      </div>
+    </div>
+
+    <div class="tabpane" id="pane-evidence">
+      <ol class="evid" id="evid"><li class="empty">提问后显示每条结论对应的证据行。</li></ol>
+    </div>
+
+    <div class="tabpane" id="pane-trace">
+      <div class="trace" id="trace"><p class="empty">提问后显示意图识别、槽位、Cypher 与耗时。</p></div>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <span>数据：NVD CVE 2024-01-01 ~ 2024-06-30（CVSS v3 HIGH/CRITICAL，全集 5 861 条，按月等量抽样 2 000 条建图）、MITRE CWE 5.1、MITRE CAPEC</span>
+  <span id="foot-session">会话 -</span>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

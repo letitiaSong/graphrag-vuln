@@ -1,0 +1,566 @@
+{
+  "cisco_cves": [
+    {
+      "month": "2024-01",
+      "n": 2
+    },
+    {
+      "month": "2024-02",
+      "n": 3
+    },
+    {
+      "month": "2024-03",
+      "n": 4
+    },
+    {
+      "month": "2024-04",
+      "n": 3
+    },
+    {
+      "month": "2024-05",
+      "n": 1
+    }
+  ],
+  "cisco_profile": [
+    {
+      "cwe": "CWE-352",
+      "name_zh": "跨站请求伪造（CSRF）",
+      "name": "Cross-Site Request Forgery",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-284",
+      "name_zh": "访问控制不当",
+      "name": "Improper Access Control",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-120",
+      "name_zh": "缓冲区复制时未检查输入长度",
+      "name": "Buffer Copy without Checking Size of Input",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-502",
+      "name_zh": "不可信数据反序列化",
+      "name": "Deserialization of Untrusted Data",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-20",
+      "name_zh": "输入验证不当",
+      "name": "Improper Input Validation",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-460",
+      "name_zh": null,
+      "name": "Improper Cleanup on Thrown Exception",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-787",
+      "name_zh": "越界写入",
+      "name": "Out-of-bounds Write",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-783",
+      "name_zh": null,
+      "name": "Operator Precedence Logic Error",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-22",
+      "name_zh": "路径遍历",
+      "name": "Improper Limitation of a Pathname to a Restricted Directory",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-23",
+      "name_zh": "相对路径遍历",
+      "name": "Relative Path Traversal",
+      "n": 1
+    }
+  ],
+  "cisco_critical": [
+    {
+      "cve": "CVE-2024-20253",
+      "score": 10.0,
+      "n_products": 7
+    }
+  ],
+  "cisco_products": [
+    {
+      "product": "cisco/ios_xe",
+      "product_name": "Cisco Aironet Access Point Software (IOS XE Controller)",
+      "n": 5
+    },
+    {
+      "product": "cisco/cisco_aironet_access_point_software",
+      "product_name": "Cisco Aironet Access Point Software",
+      "n": 2
+    },
+    {
+      "product": "cisco/wireless_lan_controller_software",
+      "product_name": "wireless lan controller software",
+      "n": 2
+    },
+    {
+      "product": "cisco/expressway",
+      "product_name": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+      "n": 1
+    },
+    {
+      "product": "cisco/telepresence_video_communication_server_software",
+      "product_name": "telepresence_video_communication_server_software",
+      "n": 1
+    }
+  ],
+  "dell_profile": [
+    {
+      "cwe": "CWE-20",
+      "name_zh": "输入验证不当",
+      "name": "Improper Input Validation",
+      "n": 4
+    },
+    {
+      "cwe": "CWE-78",
+      "name_zh": "操作系统命令注入",
+      "name": "Improper Neutralization of Special Elements used in an OS Command",
+      "n": 4
+    },
+    {
+      "cwe": "CWE-427",
+      "name_zh": "不受控的搜索路径元素",
+      "name": "Uncontrolled Search Path Element",
+      "n": 3
+    },
+    {
+      "cwe": "CWE-327",
+      "name_zh": "使用已破损或有风险的加密算法",
+      "name": "Use of a Broken or Risky Cryptographic Algorithm",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-79",
+      "name_zh": "跨站脚本（XSS）",
+      "name": "Improper Neutralization of Input During Web Page Generation",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-22",
+      "name_zh": "路径遍历",
+      "name": "Improper Limitation of a Pathname to a Restricted Directory",
+      "n": 2
+    },
+    {
+      "cwe": "CWE-295",
+      "name_zh": "证书校验不当",
+      "name": "Improper Certificate Validation",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-203",
+      "name_zh": "可观测差异信息泄露",
+      "name": "Observable Discrepancy",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-208",
+      "name_zh": "可观测时间差异",
+      "name": "Observable Timing Discrepancy",
+      "n": 1
+    },
+    {
+      "cwe": "CWE-1386",
+      "name_zh": null,
+      "name": "Insecure Operation on Windows Junction / Mount Point",
+      "n": 1
+    }
+  ],
+  "shared_cd": [
+    {
+      "cwe": "CWE-502",
+      "name_zh": "不可信数据反序列化",
+      "n_a": 1,
+      "n_b": 1
+    },
+    {
+      "cwe": "CWE-20",
+      "name_zh": "输入验证不当",
+      "n_a": 1,
+      "n_b": 4
+    },
+    {
+      "cwe": "CWE-787",
+      "name_zh": "越界写入",
+      "n_a": 1,
+      "n_b": 1
+    },
+    {
+      "cwe": "CWE-22",
+      "name_zh": "路径遍历",
+      "n_a": 1,
+      "n_b": 2
+    },
+    {
+      "cwe": "CWE-23",
+      "name_zh": "相对路径遍历",
+      "n_a": 1,
+      "n_b": 1
+    },
+    {
+      "cwe": "CWE-427",
+      "name_zh": "不受控的搜索路径元素",
+      "n_a": 1,
+      "n_b": 3
+    }
+  ],
+  "path_cd": [
+    {
+      "hops": 6,
+      "chain": [
+        {
+          "name": "cisco",
+          "n_product": 107,
+          "id": "cisco",
+          "__label__": "Vendor"
+        },
+        {
+          "name": "cisco unified contact center enterprise",
+          "display_name": "Cisco Unified Contact Center Enterprise",
+          "vendor_id": "cisco",
+          "platform": "application",
+          "id": "cisco/cisco_unified_contact_center_enterprise",
+          "__label__": "Product"
+        },
+        {
+          "name": "CVE-2024-20253",
+          "title": "A vulnerability in multiple Cisco Unified Communications and Contact Center Solutions products could allow an unauthenticated, remote attacker to execute arbitr",
+          "description": "A vulnerability in multiple Cisco Unified Communications and Contact Center Solutions products could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to the improper processing of user-provided data that is being read into memory. An attacker could exploit this vulnerability by sending a crafted message to a listening port of an affected device. A successful exploit could allow the attacker to execute arbitrary commands on the underlying operating system with the privileges of the web services user. With access to the underlying operating system, the attacker could also establish root access on the affected device.",
+          "published": "2024-01-26",
+          "last_modified": "2026-06-17",
+          "year": "2024",
+          "status": "Modified",
+          "source": "psirt@cisco.com",
+          "severity": "CRITICAL",
+          "cvss_score": 10.0,
+          "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "cvss_version": "3.1",
+          "attack_vector": "N",
+          "attack_complexity": "L",
+          "privileges_required": "N",
+          "user_interaction": "N",
+          "scope": "C",
+          "confidentiality": "H",
+          "integrity": "H",
+          "availability": "H",
+          "n_references": 1,
+          "n_products": 7,
+          "n_weaknesses": 1,
+          "has_attack_pattern": 1,
+          "cwe_primary": "CWE-502",
+          "id": "CVE-2024-20253",
+          "__label__": "Vulnerability"
+        },
+        {
+          "name": "Deserialization of Untrusted Data",
+          "name_zh": "不可信数据反序列化",
+          "abstraction": "Base",
+          "status": "Draft",
+          "description": "The product deserializes untrusted data without sufficiently ensuring that the resulting data will be valid.",
+          "n_cve": 46,
+          "depth": 2,
+          "id": "CWE-502",
+          "__label__": "WeaknessType"
+        },
+        {
+          "name": "CVE-2024-28964",
+          "title": "Dell Common Event Enabler, version 8.9.10.0 and prior, contain an insecure deserialization vulnerability in CAVATools",
+          "description": "Dell Common Event Enabler, version 8.9.10.0 and prior, contain an insecure deserialization vulnerability in CAVATools. A local unauthenticated attacker could potentially exploit this vulnerability, leading to arbitrary code execution in the context of the logged in user. Exploitation of this issue requires a victim to open a malicious file.",
+          "published": "2024-06-12",
+          "last_modified": "2026-06-17",
+          "year": "2024",
+          "status": "Modified",
+          "source": "security_alert@emc.com",
+          "severity": "HIGH",
+          "cvss_score": 7.8,
+          "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "cvss_version": "3.1",
+          "attack_vector": "L",
+          "attack_complexity": "L",
+          "privileges_required": "N",
+          "user_interaction": "R",
+          "scope": "U",
+          "confidentiality": "H",
+          "integrity": "H",
+          "availability": "H",
+          "n_references": 1,
+          "n_products": 1,
+          "n_weaknesses": 1,
+          "has_attack_pattern": 1,
+          "cwe_primary": "CWE-502",
+          "id": "CVE-2024-28964",
+          "__label__": "Vulnerability"
+        },
+        {
+          "name": "common event enabler",
+          "display_name": "Common Event Enabler",
+          "vendor_id": "dell",
+          "platform": "application",
+          "id": "dell/common_event_enabler",
+          "__label__": "Product"
+        },
+        {
+          "name": "dell",
+          "n_product": 223,
+          "id": "dell",
+          "__label__": "Vendor"
+        }
+      ]
+    }
+  ],
+  "cve0182": [
+    {
+      "cve": "CVE-2024-0182",
+      "title": "A vulnerability was found in SourceCodester Engineers Online Portal 1.0 and classified as critical",
+      "score": 9.8,
+      "level": "CRITICAL",
+      "av": "N",
+      "published": "2024-01-01",
+      "n_products": 2,
+      "n_references": 2
+    }
+  ],
+  "cve0182_products": [
+    {
+      "vendor": "janobe",
+      "product": "janobe/engineers_online_portal",
+      "product_name": "engineers online portal"
+    },
+    {
+      "vendor": "sourcecodester",
+      "product": "sourcecodester/engineers_online_portal",
+      "product_name": "Engineers Online Portal"
+    }
+  ],
+  "cve0182_refs": [
+    {
+      "domain": "vuldb.com",
+      "url": "https://vuldb.com/?ctiid.249440",
+      "tags": "Permissions Required,Third Party Advisory"
+    },
+    {
+      "domain": "vuldb.com",
+      "url": "https://vuldb.com/?id.249440",
+      "tags": "Permissions Required,Third Party Advisory"
+    }
+  ],
+  "cve20253": [
+    {
+      "cve": "CVE-2024-20253",
+      "title": "A vulnerability in multiple Cisco Unified Communications and Contact Center Solutions products could allow an unauthenticated, remote attacker to execute arbitr",
+      "score": 10.0,
+      "level": "CRITICAL",
+      "av": "N",
+      "published": "2024-01-26",
+      "n_products": 7,
+      "n_references": 1
+    }
+  ],
+  "ref_domains": [
+    {
+      "domain": "github.com",
+      "n": 602
+    },
+    {
+      "domain": "vuldb.com",
+      "n": 331
+    },
+    {
+      "domain": "git.kernel.org",
+      "n": 185
+    },
+    {
+      "domain": "patchstack.com",
+      "n": 181
+    },
+    {
+      "domain": "zerodayinitiative.com",
+      "n": 134
+    },
+    {
+      "domain": "lists.debian.org",
+      "n": 117
+    },
+    {
+      "domain": "lists.fedoraproject.org",
+      "n": 82
+    },
+    {
+      "domain": "huntr.com",
+      "n": 47
+    },
+    {
+      "domain": "cisa.gov",
+      "n": 43
+    },
+    {
+      "domain": "seclists.org",
+      "n": 42
+    }
+  ],
+  "trend": [
+    {
+      "month": "2024-01",
+      "n": 334
+    },
+    {
+      "month": "2024-02",
+      "n": 334
+    },
+    {
+      "month": "2024-03",
+      "n": 333
+    },
+    {
+      "month": "2024-04",
+      "n": 333
+    },
+    {
+      "month": "2024-05",
+      "n": 333
+    },
+    {
+      "month": "2024-06",
+      "n": 333
+    }
+  ],
+  "top_cwe": [
+    {
+      "cwe": "CWE-787",
+      "name_zh": "越界写入",
+      "name": "Out-of-bounds Write",
+      "n": 259
+    },
+    {
+      "cwe": "CWE-89",
+      "name_zh": "SQL 注入",
+      "name": "Improper Neutralization of Special Elements used in an SQL Command",
+      "n": 255
+    },
+    {
+      "cwe": "CWE-121",
+      "name_zh": "栈缓冲区溢出",
+      "name": "Stack-based Buffer Overflow",
+      "n": 131
+    },
+    {
+      "cwe": "CWE-416",
+      "name_zh": "释放后使用（UAF）",
+      "name": "Use After Free",
+      "n": 123
+    },
+    {
+      "cwe": "CWE-22",
+      "name_zh": "路径遍历",
+      "name": "Improper Limitation of a Pathname to a Restricted Directory",
+      "n": 88
+    },
+    {
+      "cwe": "CWE-434",
+      "name_zh": "危险类型文件上传",
+      "name": "Unrestricted Upload of File with Dangerous Type",
+      "n": 80
+    },
+    {
+      "cwe": "CWE-862",
+      "name_zh": "缺少授权校验",
+      "name": "Missing Authorization",
+      "n": 80
+    },
+    {
+      "cwe": "CWE-78",
+      "name_zh": "操作系统命令注入",
+      "name": "Improper Neutralization of Special Elements used in an OS Command",
+      "n": 74
+    },
+    {
+      "cwe": "CWE-352",
+      "name_zh": "跨站请求伪造（CSRF）",
+      "name": "Cross-Site Request Forgery",
+      "n": 70
+    },
+    {
+      "cwe": "CWE-125",
+      "name_zh": "越界读取",
+      "name": "Out-of-bounds Read",
+      "n": 65
+    }
+  ],
+  "cwe74_children": [
+    {
+      "child": "CWE-89",
+      "name_zh": "SQL 注入",
+      "name": "Improper Neutralization of Special Elements used in an SQL Command",
+      "n_cve": 255
+    },
+    {
+      "child": "CWE-78",
+      "name_zh": "操作系统命令注入",
+      "name": "Improper Neutralization of Special Elements used in an OS Command",
+      "n_cve": 74
+    },
+    {
+      "child": "CWE-77",
+      "name_zh": "命令注入",
+      "name": "Improper Neutralization of Special Elements used in a Command",
+      "n_cve": 44
+    },
+    {
+      "child": "CWE-94",
+      "name_zh": "代码注入",
+      "name": "Improper Control of Generation of Code",
+      "n_cve": 37
+    },
+    {
+      "child": "CWE-79",
+      "name_zh": "跨站脚本（XSS）",
+      "name": "Improper Neutralization of Input During Web Page Generation",
+      "n_cve": 20
+    },
+    {
+      "child": "CWE-1236",
+      "name_zh": "CSV 公式注入",
+      "name": "Improper Neutralization of Formula Elements in a CSV File",
+      "n_cve": 4
+    },
+    {
+      "child": "CWE-88",
+      "name_zh": "命令参数分隔符中和不当",
+      "name": "Improper Neutralization of Argument Delimiters in a Command",
+      "n_cve": 4
+    },
+    {
+      "child": "CWE-99",
+      "name_zh": null,
+      "name": "Improper Control of Resource Identifiers",
+      "n_cve": 2
+    },
+    {
+      "child": "CWE-75",
+      "name_zh": null,
+      "name": "Failure to Sanitize Special Elements into a Different Plane",
+      "n_cve": 1
+    },
+    {
+      "child": "CWE-917",
+      "name_zh": null,
+      "name": "Improper Neutralization of Special Elements used in an Expression Language Statement",
+      "n_cve": 1
+    }
+  ],
+  "conflict_hits": 0,
+  "conflict_qids": []
+}
